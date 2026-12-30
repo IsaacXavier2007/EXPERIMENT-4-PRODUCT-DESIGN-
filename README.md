@@ -39,7 +39,8 @@ Check all the dimensions and make the necessary modifications.
 Save the completed 3D model.
 
 OUTPUT:
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c2147fe4-3d67-4e5e-8d6e-5325276d0055" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/08dd7023-2ebf-4736-8453-df4dc0be5c10" />
+
 RESULT: 
 
 Thus, the given component was successfully modelled in CATIA 3DEXPERIENCE using Sketcher, Pad, Pocket, Chamfer and Fillet commands according to the given engineering drawing.
